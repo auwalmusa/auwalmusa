@@ -1,4 +1,4 @@
-# Auwal Musa | Data Analyst
+# Auwal Musa | Data Scientist & Analyst | AI/ML Engineer
 
 I turn messy operational data into insights that change decisions. Every project below follows the same discipline: a clear business problem, transparent methods, and a recommendation someone can act on.
 
