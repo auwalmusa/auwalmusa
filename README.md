@@ -4,7 +4,7 @@
 
 I’m a Chartered Chemist (CChem, MRSC). I design electrochemical experiments and write Python tools to investigate unexpected measurements in batteries and sensors.
 
-[Battery Diagnostics](https://github.com/auwalmusa/battery-diagnostics) · [Publications](#selected-publications) · [Data analytics](#data-analytics-projects) · [LinkedIn](https://www.linkedin.com/in/auwal-musa/)
+[Website](https://auwalmusa.github.io/) · [Battery Diagnostics](https://github.com/auwalmusa/battery-diagnostics) · [Publications](#selected-publications) · [Data analytics](#data-analytics-projects) · [LinkedIn](https://www.linkedin.com/in/auwal-musa/)
 
 [![Did Cell 1 really fall to 0.649 V? Open the five-page field investigation.](https://raw.githubusercontent.com/auwalmusa/battery-diagnostics/main/assets/battery-diagnostics.png)](https://github.com/auwalmusa/battery-diagnostics/blob/main/docs/cell-1.pdf)
 
@@ -29,7 +29,7 @@ My PhD at UWE Bristol explored how electrode materials affect estradiol detectio
 
 ## Data analytics projects
 
-[Full analytics portfolio](https://auwalmusa.github.io/) · [All repositories](https://github.com/auwalmusa?tab=repositories)
+[Full analytics portfolio](https://auwalmusa.github.io/analytics/) · [All repositories](https://github.com/auwalmusa?tab=repositories)
 
 - [NHS A&E](https://github.com/auwalmusa/nhs-ae-performance-analysis) · Winter waiting times across 121 providers using Python, DuckDB and Power BI.
 - [UKRI](https://github.com/auwalmusa/ukri-research-output-dynamics) and [ODA](https://github.com/auwalmusa/oda-research-funding-dashboard) · Research funding dashboards covering awards, partnerships and regional allocations.
