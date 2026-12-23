@@ -1,64 +1,54 @@
-# Auwal Musa | Electroanalyst | Research Scientist | Data Scientist & Analyst | AI/ML Engineer
+# Auwal Musa, PhD
 
-I turn messy operational data into insights that change decisions. Every project below follows the same discipline: a clear business problem, transparent methods, and a recommendation someone can act on.
+**Research Scientist · Electrochemistry, Battery Diagnostics & Scientific Computing**
 
-<p align="left">
-  <a href="https://auwalmusa.github.io"><img src="https://img.shields.io/badge/Portfolio-auwalmusa.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:auwal@waulmusa.com"><img src="https://img.shields.io/badge/Email-auwal%40waulmusa.com-3B82F6?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/auwal-musa/"><img src="https://img.shields.io/badge/LinkedIn-Auwal%20Musa-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
+I’m a Chartered Chemist (CChem, MRSC). I design electrochemical experiments and write Python tools to investigate why battery and sensor readings change.
 
----
+[Battery Diagnostics](https://github.com/auwalmusa/battery-diagnostics) · [Publications](#selected-publications) · [Data analytics](#data-analytics-projects) · [LinkedIn](https://www.linkedin.com/in/auwal-musa/)
 
-## Tech Stack
+## Battery Diagnostics
 
-<p align="left">
-  <img src="https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-  <img src="https://img.shields.io/badge/KNIME-FDD835?style=for-the-badge&logo=knime&logoColor=black" />
-</p>
+[![Did Cell 1 really fall to 0.649 V? Open the five-page field investigation.](https://raw.githubusercontent.com/auwalmusa/battery-diagnostics/main/assets/battery-diagnostics.png)](https://github.com/auwalmusa/battery-diagnostics/blob/main/docs/cell-1.pdf)
 
-SQL (PostgreSQL) · Python (pandas, scikit-learn) · Power BI · Excel · KNIME · Statistical Analysis · Data Cleaning · Stakeholder Reporting
+The battery management system logged **0.649 V** for Cell 1. The pack and the other seven cells implied **3.325 V**, assuming those channels were accurate and synchronised. I wrote a Python check to compare the readings across 17,281 records and proposed an independent terminal measurement to distinguish genuine undervoltage from a sensing fault.
 
----
+[Read the report](https://github.com/auwalmusa/battery-diagnostics/blob/main/docs/cell-1.pdf) · [Run the analysis](https://github.com/auwalmusa/battery-diagnostics#quick-start) · [Inspect the tests](https://github.com/auwalmusa/battery-diagnostics/blob/main/tests/test_voltage.py) · [Review the proposed checks](https://github.com/auwalmusa/battery-diagnostics/blob/main/docs/investigation.md#proposed-laboratory-checks)
 
-## Data Analytics Projects
+### In development
 
-| Project | Tools | Business Problem |
-| --- | --- | --- |
-| [ODA Research Funding Dashboard](https://github.com/auwalmusa/oda-research-funding-dashboard) | Power BI | Where does global ODA research funding actually go? Single-page dashboard analysing allocations by region, funder, and theme. |
-| [UKRI Research Output Dynamics](https://github.com/auwalmusa/ukri-research-output-dynamics) | SQL, Power BI | Which UKRI investments produce outputs and collaborations? Dynamic dashboard supporting strategic funding insights. |
-| [NHS A&E Performance Analysis](https://github.com/auwalmusa/nhs-ae-performance-analysis) | SQL, Power BI | Which NHS trusts are deteriorating against the four-hour standard, and why? Built on NHS England open data. |
+- **SimpleDiag** is a private research prototype for investigating battery behaviour. I’m evaluating the assumptions behind its diagnostic outputs.
+- **Battery Diagnostics with PyBaMM** is a series of modelling studies. In Episode 01, I use the same cell model at two discharge currents to ask how much charge it delivers before reaching the voltage limit.
 
----
+## Research software
 
-## How I Work
+- [Digital Battery Passport framework](https://github.com/auwalmusa/dbp-maturity-framework) · Python checks for data readiness and a JSON-LD reference schema.
+- [PetroVault-QA](https://github.com/auwalmusa/petrovault-qa) · Well-log quality checks and model evaluation on previously unseen wells.
+- [Freshwater monitoring](https://github.com/auwalmusa/pesticide-data-analysis) · Analysis of neonicotinoid concentrations using LC-MS records and Monte Carlo simulation.
 
-1. **Define the business question:** every analysis starts with a written problem statement agreed with stakeholders, not with a dataset.
-2. **Clean, analyse, validate:** reproducible pipelines in SQL and Python, with quality checks before any figure is reported.
-3. **Communicate for action:** dashboards, reports, and presentations that lead with the recommendation.
+## Selected publications
 
----
+My doctoral research at UWE Bristol explored how electrode materials and fabrication affect the detection of estradiol in water.
 
-## Scientific Research & Publications
+- [Screen-printed gold and carbon composite sensors for estradiol](https://doi.org/10.3390/bios13040491) · *Biosensors*, 2023
+- [Graphene-based electrodes for monitoring estradiol](https://doi.org/10.3390/chemosensors11060337) · *Chemosensors*, 2023
+- [Screen-printed electrochemical sensors and biosensors for oestrogens](https://doi.org/10.1016/j.trac.2021.116254) · *TrAC Trends in Analytical Chemistry*, 2021
 
-My background is scientific research, which means every number I report has been questioned, validated, and reproduced before it reaches a stakeholder. Peer-reviewed publications in analytical sensing:
+## Data analytics projects
 
-- Musa, A.M., Kiely, J., Luxton, R., & Honeychurch, K.C. (2023). *Biosensors*, 13(4), 491.
-- Musa, A.M., Kiely, J., Luxton, R., & Honeychurch, K.C. (2023). *Chemosensors*, 11(6), 337.
-- Musa, A.M., Kiely, J., Luxton, R., & Honeychurch, K.C. (2021). *TrAC Trends in Analytical Chemistry*, 139, 116254.
+I use Python, SQL and Power BI to explore public service performance and research funding. [View my data analytics portfolio](https://auwalmusa.github.io/).
 
-Related analytics work: [Neonicotinoid Concentration Analysis in Freshwater Bodies](https://github.com/auwalmusa/pesticide-data-analysis) (Python, Monte Carlo simulation for pollutant forecasting).
+- [NHS A&E performance](https://github.com/auwalmusa/nhs-ae-performance-analysis) · Which NHS trusts saw the sharpest decline in four-hour performance over winter, and which recovered fastest?
+- [UKRI research funding](https://github.com/auwalmusa/ukri-research-output-dynamics) · How did applications and awards vary across research councils?
+- [ODA research funding](https://github.com/auwalmusa/oda-research-funding-dashboard) · How was UK development research funding distributed across regions, funders and themes?
 
----
+<details>
+<summary>Analytics tools and professional development</summary>
 
-## Professional Development
+I work with PostgreSQL, Python (pandas and scikit-learn), Power BI, Excel and KNIME. I build reproducible workflows to check data quality and communicate findings through dashboards and reports.
 
-- GSK DIGDATA Step Up Career Challenge: clinical trial data analysis with ML-based treatment response prediction (2024)
-- Data science job simulations: British Airways, Boston Consulting Group, Cognizant, Commonwealth Bank (Forage, 2024)
+- **GSK DIGDATA Step Up Career Challenge, 2024** · Clinical trial data analysis and treatment response prediction.
+- **Forage data science simulations, 2024** · British Airways, Boston Consulting Group, Cognizant and Commonwealth Bank.
 
----
+</details>
 
-Open to Data Analyst, Performance Analyst and Business Intelligence Analyst roles across the UK.
+[All repositories](https://github.com/auwalmusa?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/auwal-musa/)
