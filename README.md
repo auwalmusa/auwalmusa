@@ -21,7 +21,7 @@ I’m a Chartered Chemist (CChem, MRSC). I design electrochemical experiments an
 
 ## Selected publications
 
-My PhD at UWE Bristol explored how electrode materials affect estradiol detection in water.
+My PhD explored how electrode materials affect estradiol detection in water.
 
 - [Screen-printed gold and carbon composite sensors for estradiol](https://doi.org/10.3390/bios13040491) · *Biosensors*, 2023
 - [Graphene-based electrodes for monitoring estradiol](https://doi.org/10.3390/chemosensors11060337) · *Chemosensors*, 2023
